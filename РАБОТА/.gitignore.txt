@@ -1,0 +1,14 @@
+# Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.pdb
+
+# Build
+*.dll
+*.exe
+
+# NuGet
+packages/

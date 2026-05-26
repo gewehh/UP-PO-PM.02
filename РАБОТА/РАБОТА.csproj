@@ -1,0 +1,256 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{3DBA0633-CDDF-4735-B2EA-0FA0CA2EB36E}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>РАБОТА</RootNamespace>
+    <AssemblyName>РАБОТА</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Авторизация.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Авторизация.Designer.cs">
+      <DependentUpon>Авторизация.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AppMemoryDatabase.cs" />
+    <Compile Include="FormMemoryBindings.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Выход.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Выход.Designer.cs">
+      <DependentUpon>Выход.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Главная.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Главная.Designer.cs">
+      <DependentUpon>Главная.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Закупки-Изменить.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Закупки-Изменить.Designer.cs">
+      <DependentUpon>Закупки-Изменить.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Закупки-Удалить.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Закупки-Удалить.Designer.cs">
+      <DependentUpon>Закупки-Удалить.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Закупки.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Закупки.Designer.cs">
+      <DependentUpon>Закупки.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Клиенты-Изменить.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Клиенты-Изменить.Designer.cs">
+      <DependentUpon>Клиенты-Изменить.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Клиенты-Удалить.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Клиенты-Удалить.Designer.cs">
+      <DependentUpon>Клиенты-Удалить.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Клиенты.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Клиенты.Designer.cs">
+      <DependentUpon>Клиенты.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Объекты-Удалить.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Объекты-Удалить.Designer.cs">
+      <DependentUpon>Объекты-Удалить.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Объекты.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Объекты.Designer.cs">
+      <DependentUpon>Объекты.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Обьекты-Изменить.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Обьекты-Изменить.Designer.cs">
+      <DependentUpon>Обьекты-Изменить.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Регистрация.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Регистрация.Designer.cs">
+      <DependentUpon>Регистрация.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Сотрудники-Изменить.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Сотрудники-Изменить.Designer.cs">
+      <DependentUpon>Сотрудники-Изменить.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Сотрудники-Удалить.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Сотрудники-Удалить.Designer.cs">
+      <DependentUpon>Сотрудники-Удалить.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Сотрудники.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Сотрудники.Designer.cs">
+      <DependentUpon>Сотрудники.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Техника-Изменить.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Техника-Изменить.Designer.cs">
+      <DependentUpon>Техника-Изменить.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Техника-Удалить.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Техника-Удалить.Designer.cs">
+      <DependentUpon>Техника-Удалить.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Техника.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Техника.Designer.cs">
+      <DependentUpon>Техника.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Авторизация.resx">
+      <DependentUpon>Авторизация.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Выход.resx">
+      <DependentUpon>Выход.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Главная.resx">
+      <DependentUpon>Главная.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Закупки-Изменить.resx">
+      <DependentUpon>Закупки-Изменить.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Закупки-Удалить.resx">
+      <DependentUpon>Закупки-Удалить.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Закупки.resx">
+      <DependentUpon>Закупки.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Клиенты-Изменить.resx">
+      <DependentUpon>Клиенты-Изменить.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Клиенты-Удалить.resx">
+      <DependentUpon>Клиенты-Удалить.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Клиенты.resx">
+      <DependentUpon>Клиенты.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Объекты-Удалить.resx">
+      <DependentUpon>Объекты-Удалить.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Объекты.resx">
+      <DependentUpon>Объекты.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Обьекты-Изменить.resx">
+      <DependentUpon>Обьекты-Изменить.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Регистрация.resx">
+      <DependentUpon>Регистрация.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Сотрудники-Изменить.resx">
+      <DependentUpon>Сотрудники-Изменить.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Сотрудники-Удалить.resx">
+      <DependentUpon>Сотрудники-Удалить.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Сотрудники.resx">
+      <DependentUpon>Сотрудники.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Техника-Изменить.resx">
+      <DependentUpon>Техника-Изменить.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Техника-Удалить.resx">
+      <DependentUpon>Техника-Удалить.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Техника.resx">
+      <DependentUpon>Техника.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+    <None Include="CreateRabotaDb.sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\{9A765F03-ECD7-424C-B16C-FA6BFFACCDA1}.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\{6D4DF3B2-DE51-48C0-BCD1-FCBAAB983C27}.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

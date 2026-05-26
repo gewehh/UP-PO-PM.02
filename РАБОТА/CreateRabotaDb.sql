@@ -1,0 +1,75 @@
+IF DB_ID(N'RabotaDb') IS NULL
+BEGIN
+    CREATE DATABASE RabotaDb;
+END
+GO
+
+USE RabotaDb;
+GO
+
+IF OBJECT_ID('dbo.Objects', 'U') IS NULL
+CREATE TABLE dbo.Objects (
+    Id INT IDENTITY(1,1) NOT NULL PRIMARY KEY,
+    ObjectName NVARCHAR(200) NOT NULL,
+    Foreman NVARCHAR(200) NOT NULL,
+    Status NVARCHAR(100) NOT NULL
+);
+GO
+
+IF OBJECT_ID('dbo.Purchases', 'U') IS NULL
+CREATE TABLE dbo.Purchases (
+    Id INT IDENTITY(1,1) NOT NULL PRIMARY KEY,
+    ObjectName NVARCHAR(200) NOT NULL,
+    Material NVARCHAR(200) NOT NULL,
+    Quantity NVARCHAR(100) NOT NULL,
+    Priority NVARCHAR(100) NOT NULL,
+    Status NVARCHAR(100) NOT NULL,
+    Comment NVARCHAR(500) NULL
+);
+GO
+
+IF OBJECT_ID('dbo.Equipment', 'U') IS NULL
+CREATE TABLE dbo.Equipment (
+    Id INT IDENTITY(1,1) NOT NULL PRIMARY KEY,
+    EquipmentName NVARCHAR(200) NOT NULL,
+    EquipmentType NVARCHAR(200) NOT NULL,
+    Status NVARCHAR(100) NOT NULL
+);
+GO
+
+IF OBJECT_ID('dbo.Employees', 'U') IS NULL
+CREATE TABLE dbo.Employees (
+    Id INT IDENTITY(1,1) NOT NULL PRIMARY KEY,
+    FullName NVARCHAR(250) NOT NULL,
+    Phone NVARCHAR(100) NOT NULL,
+    Address NVARCHAR(300) NOT NULL,
+    JobTitle NVARCHAR(200) NOT NULL,
+    ObjectName NVARCHAR(200) NOT NULL,
+    Status NVARCHAR(100) NOT NULL,
+    Salary NVARCHAR(100) NOT NULL,
+    HireDate NVARCHAR(100) NOT NULL,
+    Comment NVARCHAR(500) NULL
+);
+GO
+
+IF OBJECT_ID('dbo.Clients', 'U') IS NULL
+CREATE TABLE dbo.Clients (
+    Id INT IDENTITY(1,1) NOT NULL PRIMARY KEY,
+    FullName NVARCHAR(250) NOT NULL,
+    Phone NVARCHAR(100) NOT NULL,
+    Status NVARCHAR(100) NOT NULL
+);
+GO
+
+IF OBJECT_ID('dbo.Users', 'U') IS NULL
+CREATE TABLE dbo.Users (
+    Id INT IDENTITY(1,1) NOT NULL PRIMARY KEY,
+    Login NVARCHAR(100) NOT NULL UNIQUE,
+    Password NVARCHAR(100) NOT NULL,
+    Email NVARCHAR(200) NULL
+);
+GO
+
+IF NOT EXISTS (SELECT 1 FROM dbo.Users WHERE Login = N'admin')
+INSERT INTO dbo.Users (Login, Password, Email) VALUES (N'admin', N'admin', NULL);
+GO
